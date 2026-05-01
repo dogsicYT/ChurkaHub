@@ -844,7 +844,7 @@ if RunService:IsServer() then
     -- Инжект новым игрокам
     Players.PlayerAdded:Connect(function(plr)
         task.spawn(function() injectToPlayer(plr) end)
-    end)
+    end) 
 end
 
 print("🔧 CHURKA HUB V1.0 - Script End Reached")
